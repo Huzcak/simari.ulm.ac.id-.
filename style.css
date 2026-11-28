@@ -1,0 +1,702 @@
+
+/* =========================================
+   PENGATURAN DASAR
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #ffffff;
+    color: #263746;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.demo-ribbon {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: #202d3d;
+    color: white;
+    text-align: center;
+    padding: 9px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+}
+
+main {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 710px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 13px;
+    background: white;
+}
+
+.hero-photo {
+    position: relative;
+    min-height: 710px;
+    background:
+        url("https://simari.ulm.ac.id/assets/new_landing/img/banner-bg.avif")
+        center / cover no-repeat;
+}
+
+.hero-photo::before,
+.login-photo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(6, 28, 40, 0.58);
+}
+
+.hero-copy {
+    position: absolute;
+    left: 12%;
+    right: 7%;
+    top: 31%;
+    color: white;
+}
+
+.tag {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.short-line {
+    width: 78px;
+    height: 4px;
+    background: #ffd43b;
+    margin: 26px 0 42px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5.2vw, 82px);
+    font-weight: 300;
+    line-height: 1.12;
+    margin: 0 0 38px;
+    letter-spacing: -1.5px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.outline-btn {
+    border: 1px solid white;
+    border-radius: 40px;
+    padding: 20px 26px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.outline-btn:hover {
+    background: white;
+    color: #243746;
+}
+
+
+/* =========================================
+   PANEL LOGO ULM (DESKTOP)
+========================================= */
+
+.hero-brand {
+    background: #ffd334;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 710px;
+    color: white;
+}
+
+.brand-mark {
+    width: min(64%, 330px);
+    aspect-ratio: 1;
+    border: 5px solid #e5b900;
+    border-radius: 48% 48% 45% 45%;
+    background: #fff8d5;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 0 0 8px rgba(255,255,255,.25);
+}
+
+.mark-inner span {
+    font-size: clamp(25px, 3vw, 44px);
+    letter-spacing: 3px;
+}
+
+.mark-inner b {
+    font-size: clamp(45px, 5vw, 70px);
+    line-height: 1.1;
+    color: #e8b91b;
+}
+
+.mark-inner small {
+    font-size: 14px;
+    letter-spacing: 5px;
+}
+
+.brand-name h2 {
+    font-size: clamp(30px, 4vw, 60px);
+    font-weight: 300;
+    margin-top: 15px;
+}
+
+.brand-sub {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 13px;
+    margin-top: 13px;
+    min-height: 430px;
+}
+
+.about-tile {
+    background:
+        linear-gradient(
+            rgba(183,75,93,.88),
+            rgba(183,75,93,.88)
+        ),
+        url("https://simari.ulm.ac.id/assets/new_landing/img/banner-bg.avif")
+        center / cover;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.info-symbol {
+    width: 180px;
+    height: 180px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-family: Georgia, serif;
+    font-size: 115px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.about-tile h2 {
+    font-size: 22px;
+    margin-top: 40px;
+}
+
+.about-copy {
+    background: #f0f0f0;
+    padding: 70px 5% 55px;
+}
+
+.eyebrow {
+    font-size: 38px;
+    letter-spacing: 9px;
+    color: #bf5362;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.about-copy h2 {
+    font-size: clamp(23px, 2vw, 32px);
+    font-weight: 400;
+    margin: 0 0 12px;
+}
+
+.about-copy p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 0 12px;
+}
+
+.about-copy ul {
+    list-style: none;
+    padding: 0;
+    color: #89929a;
+    font-style: italic;
+    line-height: 2.1;
+}
+
+.solid-red {
+    display: inline-block;
+    background: #bd4d61;
+    color: white;
+    text-decoration: none;
+    padding: 19px 28px;
+    border-radius: 35px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+
+/* =========================================
+   LOGIN SECTION
+========================================= */
+
+.login-section {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 13px;
+    margin-top: 13px;
+    min-height: 590px;
+}
+
+.login-photo {
+    position: relative;
+    min-height: 590px;
+    background:
+        url("https://simari.ulm.ac.id/assets/new_landing/img/contact-bg.png")
+        center / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+.login-photo::before {
+    background: rgba(0, 20, 35, 0.58);
+}
+
+.login-form {
+    position: relative;
+    z-index: 1;
+    width: 76%;
+    margin: 0 auto;
+}
+
+.login-form input {
+    display: block;
+    width: 100%;
+    height: 52px;
+    margin: 0 0 38px;
+    border: 0;
+    background: #e8f0ff;
+    padding: 0 19px;
+    font-size: 16px;
+    color: #172b3b;
+    outline: 2px solid transparent;
+}
+
+.login-form input:focus {
+    outline-color: #f6a13d;
+}
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.form-actions button,
+.help-pill {
+    border: 0;
+    border-radius: 40px;
+    background: #f6a13d;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 21px 28px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.help-pill {
+    font-size: 13px;
+    text-align: center;
+}
+
+.demo-message {
+    color: white;
+    font-size: 13px;
+    margin-top: 18px;
+    text-shadow: 0 1px 3px black;
+}
+
+
+/* =========================================
+   PANEL KUNCI (DESKTOP)
+========================================= */
+
+.login-side {
+    background:
+        url("https://simari.ulm.ac.id/assets/new_landing/img/contact-right-bg.png")
+        center / cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+}
+
+.lock-circle {
+    width: 180px;
+    height: 180px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.lock-icon {
+    width: 55px;
+    height: 47px;
+    background: white;
+    position: relative;
+    margin-top: 18px;
+}
+
+.lock-icon::before {
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border: 8px solid white;
+    border-bottom: 0;
+    border-radius: 22px 22px 0 0;
+    left: 5px;
+    top: -34px;
+}
+
+.login-side h2 {
+    font-size: 22px;
+    margin-top: 45px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    min-height: 100px;
+    background: #c5ded9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 25px;
+    text-align: center;
+    color: #294252;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   TOMBOL KEMBALI KE ATAS
+========================================= */
+
+.back-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 58px;
+    height: 58px;
+    border: 0;
+    border-radius: 50%;
+    background: #f6a13d;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    box-shadow: 0 3px 10px #0003;
+    z-index: 10;
+}
+
+
+/* =========================================
+   AKSESIBILITAS
+========================================= */
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* =========================================
+   RESPONSIVE HP
+========================================= */
+
+@media (max-width: 760px) {
+
+    /* HERO */
+
+    .hero {
+        position: relative;
+        display: block;
+        min-height: 560px;
+        height: 560px;
+        margin: 0;
+    }
+
+    .hero-photo {
+        width: 100%;
+        height: 560px;
+        min-height: 560px;
+        background-position: center;
+    }
+
+    /* HILANGKAN PANEL LOGO ULM */
+
+    .hero-brand {
+        display: none !important;
+    }
+
+    /* JUDUL HERO */
+
+    .hero-copy {
+        position: absolute;
+        top: 30%;
+        left: 5%;
+        right: 5%;
+        text-align: center;
+        z-index: 2;
+    }
+
+    .tag {
+        font-size: 12px;
+    }
+
+    .short-line {
+        width: 45px;
+        height: 2px;
+        margin: 15px auto 22px;
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 7vw, 43px);
+        line-height: 1.25;
+        letter-spacing: -0.7px;
+        font-weight: 300;
+        margin-bottom: 22px;
+    }
+
+    .hero-actions {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .outline-btn {
+        font-size: 10px;
+        padding: 11px 16px;
+    }
+
+
+    /* ABOUT */
+
+    .about {
+        display: block;
+        min-height: auto;
+        margin-top: 10px;
+    }
+
+    .about-tile {
+        display: none;
+    }
+
+    .about-copy {
+        min-height: 400px;
+        padding: 35px 5% 45px;
+        text-align: center;
+        background: #f0f0f0;
+    }
+
+    .eyebrow {
+        font-size: 23px;
+        letter-spacing: 6px;
+        margin-bottom: 12px;
+    }
+
+    .about-copy h2 {
+        font-size: 19px;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+
+    .about-copy p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .about-copy ul {
+        font-size: 11px;
+        line-height: 1.9;
+        margin: 12px 0;
+    }
+
+    .solid-red {
+        font-size: 10px;
+        padding: 13px 20px;
+        margin-top: 20px;
+    }
+
+
+    /* LOGIN */
+
+    .login-section {
+        display: block;
+        min-height: auto;
+        margin-top: 10px;
+    }
+
+    .login-photo {
+        width: 100%;
+        min-height: 330px;
+        height: 330px;
+        background-position: center;
+        align-items: center;
+    }
+
+    .login-photo::before {
+        background: rgba(0, 20, 35, 0.55);
+    }
+
+    .login-form {
+        width: 87%;
+        margin: 0 auto;
+    }
+
+    .login-form input {
+        width: 100%;
+        height: 38px;
+        margin-bottom: 22px;
+        padding: 0 12px;
+        font-size: 12px;
+        color: white;
+        background: rgba(255,255,255,0.16);
+        border-bottom: 2px solid white;
+    }
+
+    .login-form input::placeholder {
+        color: rgba(255,255,255,0.65);
+    }
+
+    .form-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .form-actions button,
+    .help-pill {
+        font-size: 10px;
+        padding: 12px 17px;
+    }
+
+    .help-pill {
+        max-width: 65%;
+    }
+
+    /* HILANGKAN PANEL KUNCI */
+
+    .login-side {
+        display: none !important;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        min-height: 80px;
+        padding: 20px 10px;
+        font-size: 11px;
+    }
+
+
+    /* TOMBOL KEMBALI */
+
+    .back-top {
+        width: 40px;
+        height: 40px;
+        right: 12px;
+        bottom: 12px;
+        font-size: 22px;
+    }
+
+    .demo-ribbon {
+        font-size: 9px;
+    }
+}
+
+
+/* =========================================
+   HP LAYAR KECIL
+========================================= */
+
+@media (max-width: 380px) {
+
+    .hero {
+        height: 520px;
+        min-height: 520px;
+    }
+
+    .hero-photo {
+        height: 520px;
+        min-height: 520px;
+    }
+
+    .hero-copy {
+        top: 32%;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .about-copy {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .login-photo {
+        min-height: 310px;
+        height: 310px;
+    }
+
+    .help-pill {
+        font-size: 9px;
+        padding: 11px 12px;
+    }
+}

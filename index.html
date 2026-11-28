@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SIMARI - Sistem Informasi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="beranda">
+
+            <div class="hero-photo">
+                <div class="hero-copy">
+
+                    <div class="tag">#simpun</div>
+                    <div class="short-line"></div>
+
+                    <h1>
+                        Sistem Informasi
+                        <br>
+                        Universitas Terintegrasi
+                    </h1>
+
+                    <div class="hero-actions">
+                        <a href="#tentang" class="outline-btn">
+                            TENTANG
+                        </a>
+
+                        <a href="#masuk" class="outline-btn">
+                            MASUK SIMARI
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <aside class="hero-brand">
+
+                <img
+                    src="https://simari.ulm.ac.id/logo/ulm.png"
+                    width="300"
+                    alt="Logo ULM"
+                >
+
+                <div class="brand-name">
+                    <h2>SIMARI</h2>
+                </div>
+
+            </aside>
+
+        </section>
+
+
+        <!-- TENTANG -->
+        <section class="about" id="tentang">
+
+            <div class="about-tile">
+                <div class="info-symbol">i</div>
+                <h2>TENTANG</h2>
+            </div>
+
+            <div class="about-copy">
+
+                <div class="eyebrow">S I M A R I</div>
+
+                <h2>
+                    Sistem Informasi Universitas Terintegrasi
+                </h2>
+
+                <p>
+                    <strong>SIMARI</strong> pada halaman ini merupakan
+                    replika visual untuk pembelajaran antarmuka web.
+                    Seluruh elemen dibuat sebagai demonstrasi tampilan
+                    dan tidak terhubung ke sistem akademik atau server
+                    universitas.
+                </p>
+
+                <ul>
+                    <li>+ Sistematis</li>
+                    <li>+ Informatif</li>
+                    <li>+ Mandiri</li>
+                    <li>+ Partisipatif</li>
+                    <li>+ Utuh</li>
+                    <li>+ Non-redundansi</li>
+                </ul>
+
+                <a href="#masuk" class="solid-red">
+                    MASUK SIMARI
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOGIN SECTION -->
+        <section class="login-section" id="masuk">
+
+            <div class="login-photo">
+
+                <form
+                    class="login-form"
+                    id="demoForm"
+                    action="login.php"
+                    method="POST"
+                >
+
+                    <label for="username" class="sr-only">
+                        Username
+                    </label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Username"
+                        maxlength="100"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <label for="password" class="sr-only">
+                        Password 
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Password "
+                        autocomplete="off"
+                        required
+                    >
+
+                    <div class="form-actions">
+
+                        <button type="submit">
+                            LOGIN
+                        </button>
+                        <script>
+                            function pindahHalaman() {
+                             window.location.href = "https://simari.ulm.ac.id";
+                            }
+                        </script>
+
+                        <a href="#peringatan" class="help-pill">
+                            ANDA KORBAN/TAHU KEKERASAN SEKSUAL, KLIK DI SINI
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+            <aside class="login-side">
+
+                <div class="lock-circle">
+                    <span class="lock-icon"></span>
+                </div>
+
+                <h2>MASUK</h2>
+
+            </aside>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer id="peringatan">
+
+            <span>
+                <p>
+                    SIMARI © 2021 - UPT PTIK ULM
+                    <a
+                        rel="nofollow"
+                        href="https://simari.ulm.ac.id/site/developer"
+                        target="_blank"
+                    >
+                        Developers
+                    </a>
+                </p>
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- TOMBOL KEMBALI KE ATAS -->
+    <button
+        class="back-top"
+        id="backTop"
+        type="button"
+        aria-label="Kembali ke atas"
+    >
+        ↑
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
